@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node/Next.js
+node_modules/
+.next/
+out/
+build/
+
+# App Data (PENTING biar ga menuhin repo)
+backend/videos/*
+backend/audio/*
+!backend/videos/.gitkeep
+!backend/audio/.gitkeep
